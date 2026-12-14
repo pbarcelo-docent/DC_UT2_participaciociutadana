@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repte expert · Participació ciutadana i desenvolupament comunitari</title>
+<style>
+:root{--ink:#202638;--muted:#667085;--paper:#f5f6fa;--card:#fff;--line:#e4e7ef;--accent:#5b4bdb;--accent2:#e56b4b;--teal:#16877b;--soft:#eeedff;--gold:#f2c66d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.58 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+header{background:linear-gradient(120deg,#242d48,#4d438f 68%,#8168b5);color:white;padding:48px 22px 42px}
+.wrap{max-width:1080px;margin:auto;padding:0 20px}
+.kicker{text-transform:uppercase;letter-spacing:.13em;font-size:.75rem;font-weight:800;opacity:.8}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.08;max-width:800px;margin:12px 0}
+header p{max-width:720px;color:#e8e7f6;font-size:1.08rem}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:.83rem}
+main{padding:28px 0 70px}.progressbox{background:white;border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin:0 0 24px;position:sticky;top:8px;z-index:5;box-shadow:0 5px 22px #2026380d}
+.proghead{display:flex;justify-content:space-between;gap:12px;font-size:.9rem;font-weight:700}.bar{height:9px;background:#ececf4;border-radius:20px;overflow:hidden;margin-top:10px}.bar span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--teal));transition:width .3s}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}.navbtn,button{font:inherit;cursor:pointer;border:0;border-radius:10px;padding:10px 14px;font-weight:700}.navbtn{background:#e9e9f2;color:#45445c}.navbtn.active{background:var(--accent);color:white}
+section{scroll-margin-top:100px;margin:26px 0}.sectionhead{display:flex;align-items:flex-start;gap:14px;margin-bottom:16px}.num{flex:0 0 42px;height:42px;border-radius:13px;background:var(--soft);color:var(--accent);display:grid;place-items:center;font-weight:900}
+h2{font-size:1.65rem;line-height:1.2;margin:0 0 5px}h3{margin:0 0 8px;font-size:1.12rem}.sub{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}.card{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:0 7px 25px #20263808}.card p:last-child{margin-bottom:0}
+.callout{border-left:4px solid var(--teal);background:#eaf6f3;padding:14px 17px;border-radius:0 12px 12px 0;margin:16px 0}
+.tag{display:inline-block;background:#f0efff;color:#4e43b8;padding:3px 9px;border-radius:99px;font-size:.78rem;font-weight:800;margin:2px 4px 5px 0}
+.muted{color:var(--muted)}.small{font-size:.9rem}.choice{display:block;border:1px solid var(--line);padding:12px 14px;border-radius:12px;margin:8px 0;background:white;cursor:pointer;text-align:left;width:100%;color:var(--ink)}
+.choice:hover{border-color:var(--accent)}.choice.selected{border:2px solid var(--accent);background:#f5f3ff}.feedback{margin-top:10px;padding:12px 14px;border-radius:10px;display:none}.feedback.show{display:block}.good{background:#e8f5ef;color:#176044}.bad{background:#fff1e9;color:#85452d}
+textarea,input[type=text]{width:100%;border:1px solid #cfd3df;border-radius:11px;padding:12px;font:inherit;background:#fff;color:var(--ink)}
+textarea{min-height:110px;resize:vertical}.field{margin:12px 0}.field label{font-weight:750;display:block;margin-bottom:6px}
+button.primary{background:var(--accent);color:white}button.secondary{background:#eeedf6;color:#3e3a65}button:focus,.choice:focus{outline:3px solid #b9b1ff;outline-offset:2px}
+details{border:1px solid var(--line);border-radius:12px;padding:13px 15px;background:white;margin:9px 0}summary{font-weight:750;cursor:pointer}
+.timeline{border-left:3px solid #d9d5fa;margin:10px 0 0 9px;padding-left:22px}.era{position:relative;padding:0 0 18px}.era:before{content:"";position:absolute;left:-31px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--accent);border:3px solid white;box-shadow:0 0 0 2px #d9d5fa}
+table{width:100%;border-collapse:collapse;font-size:.94rem}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f5f4fb}
+footer{padding:30px 20px;background:#252c43;color:#e6e8f2;text-align:center}
+@media(max-width:720px){.grid{grid-template-columns:1fr}.progressbox{position:static}.wrap{padding:0 15px}header{padding-top:35px}}
+@media print{body{background:white}.progressbox,nav,.no-print,button{display:none!important}.card{break-inside:avoid;box-shadow:none}.wrap{max-width:none}header{background:#34305d!important;print-color-adjust:exact;-webkit-print-color-adjust:exact}section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="kicker">Desenvolupament comunitari · Unitat 2</div>
+<h1>Participar no és només opinar.<br>És compartir poder i transformar.</h1>
+<p>Repte de nivell expert per revisar conceptes, interpretar processos històrics i normatius, prendre decisions professionals i qüestionar quan una participació és realment significativa.</p>
+<div class="meta"><span class="pill">Nivell expert</span><span class="pill">4 missions</span><span class="pill">Anàlisi · decisió · reflexió</span></div>
+</div></header>
+<main class="wrap">
+<div class="progressbox"><div class="proghead"><span>El teu recorregut</span><span id="progressText">0 de 4 missions completades</span></div><div class="bar"><span id="progressBar"></span></div></div>
+<nav class="no-print">
+<button class="navbtn active" data-go="m1">1 · Conceptes</button><button class="navbtn" data-go="m2">2 · Història</button><button class="navbtn" data-go="m3">3 · Disseny</button><button class="navbtn" data-go="m4">4 · Cas professional</button>
+</nav>
+
+<section id="m1">
+<div class="sectionhead"><div class="num">01</div><div><h2>Missió 1. Distingir per intervenir</h2><p class="sub">No basta conèixer definicions: cal saber què impliquen en una situació concreta.</p></div></div>
+<div class="grid">
+<div class="card"><h3>Participació ciutadana</h3><p>Implicació activa de les persones en la presa de decisions, la planificació i la gestió dels assumptes públics que afecten la seva vida i el seu entorn.</p><span class="tag">Corresponsabilitat</span><span class="tag">Diàleg</span><span class="tag">Decisió</span></div>
+<div class="card"><h3>Desenvolupament comunitari</h3><p>Procés pel qual una comunitat identifica necessitats, mobilitza recursos i actua col·lectivament per millorar les seves condicions socials, econòmiques, culturals i ambientals.</p><span class="tag">Acció col·lectiva</span><span class="tag">Recursos</span><span class="tag">Transformació</span></div>
+</div>
+<div class="callout"><strong>Idea per retenir:</strong> la participació és motor del desenvolupament comunitari; l’acció comunitària, quan obté resultats i reforça la confiança i el sentiment de pertinença, pot generar més participació.</div>
+<div class="card">
+<h3>Repte 1A · Quin és el diagnòstic més precís?</h3>
+<p>Un ajuntament convoca una sessió perquè el veïnat escolti el projecte de reforma d’una plaça. No s’hi poden fer esmenes ni modificar-ne el disseny. Com qualificaries aquesta situació?</p>
+<div id="q1">
+<button class="choice" data-correct="0">És participació efectiva perquè la ciutadania ha estat convocada i informada.</button>
+<button class="choice" data-correct="1">Hi ha informació, però no necessàriament participació en la presa de decisions.</button>
+<button class="choice" data-correct="0">És desenvolupament comunitari perquè l’actuació afecta un espai del barri.</button>
+</div><div class="feedback" id="f1"></div>
+</div>
+<div class="card">
+<h3>Repte 1B · Tipus i nivells: no els confonguis</h3>
+<p>Una associació veïnal participa en una comissió municipal i, alhora, organitza una xarxa de suport al barri. Identifica les dues dimensions que hi apareixen.</p>
+<div id="q2">
+<button class="choice" data-correct="1">Participació associativa i institucional; també hi ha acció comunitària en la xarxa de suport.</button>
+<button class="choice" data-correct="0">Participació directa i nivell individual, perquè cada persona hi assisteix.</button>
+<button class="choice" data-correct="0">Participació indirecta exclusivament, perquè hi ha una associació.</button>
+</div><div class="feedback" id="f2"></div>
+</div>
+<div class="card">
+<h3>Repte 1C · Anàlisi crítica</h3>
+<p>El material diferencia quatre tipus: directa, indirecta, associativa i comunitària. Explica per què participar en una votació puntual no equival necessàriament a participar comunitàriament.</p>
+<div class="field"><label for="reflection1">La teva argumentació (3–5 frases)</label><textarea id="reflection1" placeholder="Pensa en la diferència entre decidir i col·laborar de manera continuada..."></textarea></div>
+</div>
+<button class="primary no-print" onclick="complete('m1')">Completa la missió 1</button>
+</section>
+
+<section id="m2">
+<div class="sectionhead"><div class="num">02</div><div><h2>Missió 2. Llegir la participació en perspectiva històrica</h2><p class="sub">Relaciona els canvis polítics i socials amb qui podia participar, com ho feia i amb quin poder.</p></div></div>
+<div class="card">
+<h3>Una línia del temps per interpretar</h3>
+<div class="timeline">
+<div class="era"><strong>Principis del segle XX</strong><p>Participació política limitada i desigual; sufragi restringit i protagonisme de partits, sindicats, cooperatives i moviments obrers i feministes.</p></div>
+<div class="era"><strong>1945–1960 · Postguerra</strong><p>Reconstrucció democràtica i drets humans. Declaració Universal dels Drets Humans (1948), Consell d’Europa (1949) i Conveni Europeu de Drets Humans (1950).</p></div>
+<div class="era"><strong>1960–1980 · Nous moviments socials</strong><p>Feminisme, ecologisme, pacifisme i drets civils. La ciutadania reclama no només votar, sinó decidir i transformar.</p></div>
+<div class="era"><strong>1990–2000 · Unió Europea</strong><p>Maastricht (1992), Amsterdam (1997) i Lisboa (2009, art. 11 TUE): es reforça la dimensió participativa i el diàleg amb la societat civil.</p></div>
+<div class="era"><strong>Segle XXI · Digitalització i govern obert</strong><p>Plataformes, iniciatives ciutadanes, pressupostos participatius, fòrums i consultes. La participació és també digital, col·laborativa i deliberativa.</p></div>
+</div>
+</div>
+<div class="card">
+<h3>Repte 2A · Ordena el sentit del canvi</h3>
+<p>Quina lectura interpreta millor l’evolució europea descrita al material?</p>
+<div id="q3">
+<button class="choice" data-correct="0">S’ha substituït la participació associativa per la digital, que ja garanteix la igualtat d’accés.</button>
+<button class="choice" data-correct="1">S’ha ampliat el repertori: del vot i l’organització social cap a formes deliberatives, col·laboratives i digitals, sense que això elimini les desigualtats.</button>
+<button class="choice" data-correct="0">La participació ha deixat de tenir una dimensió política i ara és sobretot tecnològica.</button>
+</div><div class="feedback" id="f3"></div>
+</div>
+<div class="card">
+<h3>Repte 2B · El cas de l’Estat espanyol</h3>
+<p>Una estudiant afirma: «Durant el franquisme no hi va haver participació de cap tipus». Quina resposta és més ajustada al material?</p>
+<div id="q4">
+<button class="choice" data-correct="1">Les formes lliures van ser reprimides, però a finals dels 60 i 70 sorgiren moviments veïnals, feministes i obrers, sovint clandestins.</button>
+<button class="choice" data-correct="0">La participació va continuar amb normalitat dins les associacions independents.</button>
+<button class="choice" data-correct="0">La participació es va limitar al vot i als ajuntaments democràtics.</button>
+</div><div class="feedback" id="f4"></div>
+</div>
+<div class="card">
+<h3>Repte 2C · Connecta història i drets</h3>
+<p>Relaciona cada fita amb la seva aportació principal.</p>
+<table><thead><tr><th>Fita</th><th>Aportació que destaca el material</th></tr></thead><tbody>
+<tr><td>Constitució espanyola de 1978</td><td>Articles 9.2 i 23: promoció dels poders públics i dret a participar en els assumptes públics.</td></tr>
+<tr><td>Tractat de Maastricht (1992)</td><td>Ciutadania europea i drets polítics com votar i ser elegit en eleccions municipals i europees.</td></tr>
+<tr><td>Tractat de Lisboa (2009)</td><td>Article 11 TUE: diàleg obert, transparent i regular amb ciutadania i associacions representatives.</td></tr>
+</tbody></table>
+<div class="field"><label for="reflection2">Quin risc hi ha si confonem l’existència formal d’un dret amb la possibilitat real d’exercir-lo?</label><textarea id="reflection2" placeholder="Argumenta-ho amb una referència a les etapes històriques..."></textarea></div>
+</div>
+<button class="primary no-print" onclick="complete('m2')">Completa la missió 2</button>
+</section>
+
+<section id="m3">
+<div class="sectionhead"><div class="num">03</div><div><h2>Missió 3. Triar instruments amb criteri</h2><p class="sub">Un instrument no és participatiu per si mateix: depèn de la finalitat, del poder que s’hi comparteix i de qui hi pot accedir.</p></div></div>
+<div class="grid">
+<div class="card"><h3>Estructures i espais</h3><p><strong>Assemblees:</strong> debat i decisió col·lectiva.</p><p><strong>Consells:</strong> òrgans consultius o participatius d’un àmbit.</p><p><strong>Comissions:</strong> equips temporals per a temes concrets.</p><p><strong>Tallers i fòrums:</strong> intercanvi, formació i propostes.</p></div>
+<div class="card"><h3>Mètodes de consulta</h3><p>Consultes i referèndums locals, enquestes, qüestionaris, entrevistes individuals o grupals i focus groups moderats.</p><p class="muted small">Cal distingir recollir opinions, deliberar i prendre decisions.</p></div>
+<div class="card"><h3>Tecnologia</h3><p>Plataformes com Decidim o e-Participa, xarxes socials i aplicacions mòbils per proposar, votar o fer seguiment.</p><p class="muted small">Amplien canals, però requereixen formació i inclusió digital.</p></div>
+<div class="card"><h3>Recursos per sostenir el procés</h3><p><strong>Humans:</strong> professionals, educadors, tècnics, dinamitzadors i voluntariat.</p><p><strong>Materials:</strong> espais, equipaments, materials de comunicació i mitjans locals.</p><p><strong>Socials:</strong> xarxes, entitats, associacions i institucions.</p></div>
+</div>
+<div class="card">
+<h3>Repte 3A · Disseny d’un procés participatiu</h3>
+<p>Un barri vol decidir com millorar la convivència a una plaça. Hi ha persones grans, joves, famílies nouvingudes, comerços i entitats. Part del veïnat té dificultats d’accés digital. Dissenya una combinació d’instruments i justifica-la.</p>
+<div class="field"><label for="instruments">1. Quins espais i mètodes utilitzaries?</label><textarea id="instruments" placeholder="Per exemple: entrevistes, assemblea, grups de treball... Explica què aporta cada instrument."></textarea></div>
+<div class="field"><label for="inclusion">2. Com evitaries que les veus habitualment menys escoltades quedassin fora?</label><textarea id="inclusion" placeholder="Pensa en horaris, llenguatge, accessibilitat, canals presencials i digitals..."></textarea></div>
+<div class="field"><label for="power">3. Quina decisió concreta estaria en mans de la ciutadania i quina responsabilitat conservaria l’administració?</label><textarea id="power" placeholder="Delimita el poder de decisió, els límits i la rendició de comptes."></textarea></div>
+</div>
+<div class="card">
+<h3>Repte 3B · Diagnòstic d’un procés feble</h3>
+<p>Una consulta digital rep 600 aportacions, però la majoria provenen de persones que ja participen habitualment. No hi ha retorn sobre quines propostes s’incorporen.</p>
+<div id="q5">
+<button class="choice" data-correct="0">És un èxit perquè el nombre d’aportacions és elevat.</button>
+<button class="choice" data-correct="1">Hi ha indicis de desigualtat d’accés i manca de retorn; cal valorar inclusió, influència i transparència.</button>
+<button class="choice" data-correct="0">La solució és eliminar els canals digitals i fer només una votació presencial.</button>
+</div><div class="feedback" id="f5"></div>
+</div>
+<button class="primary no-print" onclick="complete('m3')">Completa la missió 3</button>
+</section>
+
+<section id="m4">
+<div class="sectionhead"><div class="num">04</div><div><h2>Missió 4. Cas professional: del procés a la transformació</h2><p class="sub">Integra conceptes, instruments, marc normatiu i recursos en una proposta viable.</p></div></div>
+<div class="card">
+<span class="tag">Situació professional</span><span class="tag">Palma · escala de barri</span>
+<h3>El conflicte de la plaça</h3>
+<p>Un districte de Palma estudia reorganitzar una plaça. Algunes persones demanen més espai per al joc i l’estada; d’altres volen facilitar l’activitat comercial. Una entitat denuncia que les reunions convocades fins ara no incorporen prou les persones amb responsabilitats de cura ni les que tenen barreres digitals. L’ajuntament vol obrir un procés de participació abans de prendre una decisió.</p>
+<p><strong>La teva tasca:</strong> com a professional de dinamització comunitària, proposa un procés que no es limiti a recollir opinions, sinó que afavoreixi la implicació, la deliberació i una resposta pública argumentada.</p>
+</div>
+<div class="card">
+<h3>Repte 4A · Marc normatiu: quin encaix té?</h3>
+<p>Selecciona les referències del material que poden orientar el procés. (Pots marcar-ne més d’una.)</p>
+<label class="choice"><input type="checkbox" class="law" value="Constitució 1978, arts. 9.2 i 23"> Constitució espanyola de 1978, articles 9.2 i 23</label>
+<label class="choice"><input type="checkbox" class="law" value="Llei 7/1985"> Llei 7/1985, reguladora de les bases del règim local</label>
+<label class="choice"><input type="checkbox" class="law" value="Llei 12/2019"> Llei 12/2019, de consultes populars i altres processos participatius de les Illes Balears</label>
+<label class="choice"><input type="checkbox" class="law" value="Reglament Palma 2004"> Reglament orgànic de participació ciutadana de Palma (2004)</label>
+<label class="choice"><input type="checkbox" class="law" value="CEDH 1950"> Conveni Europeu de Drets Humans (1950), com a marc de llibertats de reunió i associació</label>
+<div class="field"><label for="lawReason">Justifica com a mínim dues referències i explica per què caldria comprovar el procediment municipal concret abans d’aplicar-les.</label><textarea id="lawReason" placeholder="No n'hi ha prou amb enumerar lleis: explica quin nivell institucional i quin aspecte del procés orienten."></textarea></div>
+</div>
+<div class="card">
+<h3>Repte 4B · Pla de treball professional</h3>
+<div class="field"><label for="phases">Fases del procés (diagnosi, deliberació, decisió, retorn i seguiment)</label><textarea id="phases" placeholder="Descriu què faries a cada fase i qui hi participaria."></textarea></div>
+<div class="field"><label for="resources">Recursos humans, materials i socials necessaris</label><textarea id="resources" placeholder="Identifica recursos concrets i possibles aliances comunitàries."></textarea></div>
+<div class="field"><label for="evaluation">Com sabries si la participació ha estat significativa?</label><textarea id="evaluation" placeholder="Proposa indicadors: diversitat de participants, capacitat d'incidència, retorn, continuïtat, xarxes..."></textarea></div>
+</div>
+<div class="card">
+<h3>Repte 4C · Reflexió professional final</h3>
+<p>Un procés pot complir formalment els tràmits i, tanmateix, reproduir desigualtats de veu i influència. Argumenta aquesta afirmació i formula tres criteris que aplicaràs com a professional per no confondre «ser consultat» amb «poder participar».</p>
+<div class="field"><label for="finalReflection">La teva reflexió argumentada</label><textarea id="finalReflection" placeholder="Construeix una resposta amb una idea central, arguments i criteris professionals concrets."></textarea></div>
+</div>
+<div class="callout"><strong>Recordatori professional:</strong> el material situa el/la dinamitzador/a comunitari/a com a figura clau per promoure processos participatius, enfortir xarxes i acompanyar la ciutadania. No decideix en lloc de la comunitat: facilita condicions perquè aquesta pugui implicar-se.</div>
+<button class="primary no-print" onclick="complete('m4')">Completa la missió 4</button>
+</section>
+
+<section id="tancament">
+<div class="sectionhead"><div class="num">★</div><div><h2>Tancament · Què t’emportes?</h2><p class="sub">Autoavaluació i síntesi del teu aprenentatge.</p></div></div>
+<div class="card">
+<h3>Abans de donar el repte per acabat...</h3>
+<label class="choice"><input type="checkbox" class="selfcheck"> Puc diferenciar participació directa, indirecta, associativa i comunitària.</label>
+<label class="choice"><input type="checkbox" class="selfcheck"> Puc explicar l’evolució històrica de la participació a Europa i a l’Estat espanyol.</label>
+<label class="choice"><input type="checkbox" class="selfcheck"> Sé seleccionar instruments segons la finalitat i les barreres d’accés.</label>
+<label class="choice"><input type="checkbox" class="selfcheck"> Puc relacionar el procés amb el marc normatiu estatal, autonòmic i municipal del material.</label>
+<label class="choice"><input type="checkbox" class="selfcheck"> Sé justificar si un procés genera incidència real, inclusió i corresponsabilitat.</label>
+<div class="field"><label for="takeaway">La pregunta que em queda oberta</label><textarea id="takeaway" placeholder="Quina tensió, límit o contradicció de la participació t'agradaria continuar investigant?"></textarea></div>
+<button class="secondary no-print" onclick="window.print()">Descarrega / imprimeix el dossier en PDF</button>
+<button class="secondary no-print" onclick="downloadAnswers()">Descarrega les meves respostes (.txt)</button>
+<p class="small muted">Consell: per obtenir un PDF, tria «Desa com a PDF» a la finestra d’impressió. Les respostes escrites s’inclouran al document imprès.</p>
+</div>
+</section>
+</main>
+<footer><div class="wrap"><strong>DC · Unitat 2</strong><br>Repàs expert de participació ciutadana i desenvolupament comunitari<br><span class="small">Material de base: document de la unitat facilitat per la docent.</span></div></footer>
+<script>
+const completed=new Set();
+const explanations={
+q1:"Correcte. La convocatòria i la informació són condicions útils, però si no hi ha possibilitat d'influir en la decisió, no podem afirmar que hi hagi participació efectiva en la presa de decisions.",
+q2:"Correcte. La participació associativa es canalitza a través de l'entitat; la comissió és un espai institucional. La xarxa de suport és una acció col·lectiva pròpia de la dimensió comunitària.",
+q3:"Correcte. El repertori s'amplia, però la digitalització no elimina per si mateixa la bretxa digital ni garanteix una distribució igualitària de la influència.",
+q4:"Correcte. El material descriu repressió de les formes lliures i, alhora, resistències i moviments socials clandestins que contribuïren a preparar la transició.",
+q5:"Correcte. El volum d'aportacions no basta: cal examinar qui hi participa, qui queda fora, si les propostes incideixen i si l'administració dona retorn."
+};
+document.querySelectorAll('#q1,#q2,#q3,#q4,#q5').forEach((group,i)=>{
+ const id='q'+(i+1), fb=document.getElementById('f'+(i+1));
+ group.querySelectorAll('.choice').forEach(btn=>btn.addEventListener('click',()=>{
+  group.querySelectorAll('.choice').forEach(b=>b.classList.remove('selected'));btn.classList.add('selected');
+  const ok=btn.dataset.correct==='1';fb.className='feedback show '+(ok?'good':'bad');
+  fb.textContent=ok?explanations[id]:'No exactament. Torna a llegir el cas i fixa’t en la diferència entre informar, consultar, decidir i actuar col·lectivament.';
+ }));
+});
+function complete(id){completed.add(id);updateProgress();document.getElementById(id).scrollIntoView({behavior:'smooth'});}
+function updateProgress(){document.getElementById('progressText').textContent=completed.size+' de 4 missions completades';document.getElementById('progressBar').style.width=(completed.size/4*100)+'%';}
+document.querySelectorAll('.navbtn').forEach(b=>b.addEventListener('click',()=>{document.getElementById(b.dataset.go).scrollIntoView({behavior:'smooth'});document.querySelectorAll('.navbtn').forEach(x=>x.classList.toggle('active',x===b));}));
+function downloadAnswers(){
+ const fields=[...document.querySelectorAll('textarea')];
+ let out='DC · UNITAT 2 — RESPOSTES DEL REPTE EXPERT\n\n';
+ fields.forEach(f=>{if(f.value.trim()){let label=f.closest('.field')?.querySelector('label')?.innerText||f.id;out+=label+'\n'+f.value.trim()+'\n\n';}});
+ const laws=[...document.querySelectorAll('.law:checked')].map(x=>x.value);
+ out+='Referències normatives seleccionades: '+(laws.join('; ')||'Cap')+'\n';
+ const blob=new Blob([out],{type:'text/plain;charset=utf-8'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='respostes_repte_DC_UT2.txt';a.click();URL.revokeObjectURL(url);
+}
+</script>
+</body></html>
